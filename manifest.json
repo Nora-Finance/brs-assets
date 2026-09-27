@@ -1,0 +1,972 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-27T18:18:30Z",
+  "identity": {
+    "sourceRelease": "BRS Kit de marca 2026-09-20",
+    "geometry": "Duas curvas",
+    "primary": "logo/brs.svg",
+    "primaryRaster": "logo/brs-256.png"
+  },
+  "files": [
+    {
+      "path": "coins/brs-moeda-grafite-flutuante.png",
+      "sha256": "aa9513adcbb816d527eb643cd3d3a4356e3cbe5bd4881d42b6c11240d1751928",
+      "bytes": 978794,
+      "source": "moedas-3d/brs-moeda-grafite-flutuante.png",
+      "sourceSha256": "aa9513adcbb816d527eb643cd3d3a4356e3cbe5bd4881d42b6c11240d1751928",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-grafite-flutuante.webp",
+      "sha256": "e6b5c5c050c14ab6542509fedf6ef1d9daac97163261aca453caacd40687adc4",
+      "bytes": 625738,
+      "source": "moedas-3d/brs-moeda-grafite-flutuante.webp",
+      "sourceSha256": "e6b5c5c050c14ab6542509fedf6ef1d9daac97163261aca453caacd40687adc4",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-grafite-perspectiva.png",
+      "sha256": "ed016f87ec8b3d7295f0f406fae60a986814393cc45a86c45e5eec5d760072b3",
+      "bytes": 1088457,
+      "source": "moedas-3d/brs-moeda-grafite-perspectiva.png",
+      "sourceSha256": "ed016f87ec8b3d7295f0f406fae60a986814393cc45a86c45e5eec5d760072b3",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-grafite-perspectiva.webp",
+      "sha256": "3bc0db77a5ed35d6802189848f3d0782a85b82aa1d814a105dfb71c3c004bc52",
+      "bytes": 718438,
+      "source": "moedas-3d/brs-moeda-grafite-perspectiva.webp",
+      "sourceSha256": "3bc0db77a5ed35d6802189848f3d0782a85b82aa1d814a105dfb71c3c004bc52",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-deitada.png",
+      "sha256": "43d9b774a868996f3f7112d7f74c387eefc7f531e65f04d359e17c89f43d73a6",
+      "bytes": 650678,
+      "source": "moedas-3d/brs-moeda-lima-deitada.png",
+      "sourceSha256": "43d9b774a868996f3f7112d7f74c387eefc7f531e65f04d359e17c89f43d73a6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-deitada.webp",
+      "sha256": "52ef1a8b1b31c65b84e4a45a005ed7286ae09e8f12ca9f178f8f05c963def832",
+      "bytes": 444254,
+      "source": "moedas-3d/brs-moeda-lima-deitada.webp",
+      "sourceSha256": "52ef1a8b1b31c65b84e4a45a005ed7286ae09e8f12ca9f178f8f05c963def832",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-diagonal.png",
+      "sha256": "d6cebb1a14d733701806ca5c523331d3cc7395de871b2562923f0255e32e6d5e",
+      "bytes": 908200,
+      "source": "moedas-3d/brs-moeda-lima-diagonal.png",
+      "sourceSha256": "d6cebb1a14d733701806ca5c523331d3cc7395de871b2562923f0255e32e6d5e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-diagonal.webp",
+      "sha256": "fbbb65c5c87040ec359028a870ba63fdf786bc6d85978827dcf9407f6cf9a11a",
+      "bytes": 588748,
+      "source": "moedas-3d/brs-moeda-lima-diagonal.webp",
+      "sourceSha256": "fbbb65c5c87040ec359028a870ba63fdf786bc6d85978827dcf9407f6cf9a11a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-dupla.png",
+      "sha256": "eb52187c3f59d72aff53737e7b36a57e62d3f102b6d81cb050787196741ac8cc",
+      "bytes": 1004484,
+      "source": "moedas-3d/brs-moeda-lima-dupla.png",
+      "sourceSha256": "eb52187c3f59d72aff53737e7b36a57e62d3f102b6d81cb050787196741ac8cc",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-dupla.webp",
+      "sha256": "d6911dee049732a7bbf3851d773a6167694182b8d42f959635664f9094b0bf32",
+      "bytes": 667850,
+      "source": "moedas-3d/brs-moeda-lima-dupla.webp",
+      "sourceSha256": "d6911dee049732a7bbf3851d773a6167694182b8d42f959635664f9094b0bf32",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-empilhadas.png",
+      "sha256": "069c4cac00ab81ab39e5f265146e6af0030d52d0332b1dba8b8558ae687b490c",
+      "bytes": 1122707,
+      "source": "moedas-3d/brs-moeda-lima-empilhadas.png",
+      "sourceSha256": "069c4cac00ab81ab39e5f265146e6af0030d52d0332b1dba8b8558ae687b490c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-empilhadas.webp",
+      "sha256": "ec1a9ad56b429054bb1b7194c6253792ca4ab47e6fe3c7816e17d5cc017366db",
+      "bytes": 731498,
+      "source": "moedas-3d/brs-moeda-lima-empilhadas.webp",
+      "sourceSha256": "ec1a9ad56b429054bb1b7194c6253792ca4ab47e6fe3c7816e17d5cc017366db",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-frontal.png",
+      "sha256": "803a7d15ac2a1402e04665387d2d4d0d43e5811e3db23f5519a43edde41c3701",
+      "bytes": 997657,
+      "source": "moedas-3d/brs-moeda-lima-frontal.png",
+      "sourceSha256": "803a7d15ac2a1402e04665387d2d4d0d43e5811e3db23f5519a43edde41c3701",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-frontal.webp",
+      "sha256": "ffd511dbc232b4cc8ac56a95cfb2acf2b2fa83128c051752445ab7b35bdd974a",
+      "bytes": 652184,
+      "source": "moedas-3d/brs-moeda-lima-frontal.webp",
+      "sourceSha256": "ffd511dbc232b4cc8ac56a95cfb2acf2b2fa83128c051752445ab7b35bdd974a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-inclinada-esquerda.png",
+      "sha256": "d1b26682ac32d39d92562f8aaf6ab420d4cd6b8d093a4482420638612981e961",
+      "bytes": 1009179,
+      "source": "moedas-3d/brs-moeda-lima-inclinada-esquerda.png",
+      "sourceSha256": "d1b26682ac32d39d92562f8aaf6ab420d4cd6b8d093a4482420638612981e961",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-lima-inclinada-esquerda.webp",
+      "sha256": "ba3fb835c0871450adc478f5ceaebef32e7579fa0ba87c4297947fad0746e846",
+      "bytes": 655306,
+      "source": "moedas-3d/brs-moeda-lima-inclinada-esquerda.webp",
+      "sourceSha256": "ba3fb835c0871450adc478f5ceaebef32e7579fa0ba87c4297947fad0746e846",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-prata-frontal.png",
+      "sha256": "0b7bea8af843bf39e0e4c4005fed534c83c320e3976f70a700b5942e3acbdc60",
+      "bytes": 1159829,
+      "source": "moedas-3d/brs-moeda-prata-frontal.png",
+      "sourceSha256": "0b7bea8af843bf39e0e4c4005fed534c83c320e3976f70a700b5942e3acbdc60",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-prata-frontal.webp",
+      "sha256": "67c68b2f388e62a3d2607c08c7387b24b1ea74b11a59a355a08d9e24b8cf5ee9",
+      "bytes": 746686,
+      "source": "moedas-3d/brs-moeda-prata-frontal.webp",
+      "sourceSha256": "67c68b2f388e62a3d2607c08c7387b24b1ea74b11a59a355a08d9e24b8cf5ee9",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-prata-inclinada.png",
+      "sha256": "37c298b5dd0d86e90ab23d1d386b4ba847e996ae6ba64aa2d9bec33d11c53285",
+      "bytes": 1097335,
+      "source": "moedas-3d/brs-moeda-prata-inclinada.png",
+      "sourceSha256": "37c298b5dd0d86e90ab23d1d386b4ba847e996ae6ba64aa2d9bec33d11c53285",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "coins/brs-moeda-prata-inclinada.webp",
+      "sha256": "85b60437b53af74f1069d25b890896b168e5de2882583b59979e638b4cd642a7",
+      "bytes": 698276,
+      "source": "moedas-3d/brs-moeda-prata-inclinada.webp",
+      "sourceSha256": "85b60437b53af74f1069d25b890896b168e5de2882583b59979e638b4cd642a7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "colors/paleta.gpl",
+      "sha256": "8ac909bebd38b911f3c4fdc8e238162940f79373cbcf19348f45692a76d27612",
+      "bytes": 125,
+      "source": "paleta.gpl",
+      "sourceSha256": "8ac909bebd38b911f3c4fdc8e238162940f79373cbcf19348f45692a76d27612",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "colors/paleta.json",
+      "sha256": "e495f52a71e74e0e100ae8fbaa31fb721401b52a3e227613eda677ce51bbe58d",
+      "bytes": 117,
+      "source": "paleta.json",
+      "sourceSha256": "e495f52a71e74e0e100ae8fbaa31fb721401b52a3e227613eda677ce51bbe58d",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-1024.png",
+      "sha256": "7e258e9c82833a621b0434cf350353a5f307126790d5e0995de099e79258f791",
+      "bytes": 51344,
+      "source": "icones/brs-icone-verde-1024.png",
+      "sourceSha256": "7e258e9c82833a621b0434cf350353a5f307126790d5e0995de099e79258f791",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-200.png",
+      "sha256": "b9e60679cfa167ef2555ffc94b2073f2b9d3be562a2b606a05a5011aa212a0fd",
+      "bytes": 9452,
+      "source": "vetores/brs-icone-verde.svg",
+      "sourceSha256": "17f88cca0d3d24e9ef01c6cb62969f30bbdf085fdc6aa907db1086c53d9b802c",
+      "method": "vector-render-200x200"
+    },
+    {
+      "path": "logo/brs-2048.png",
+      "sha256": "31bd55164443e165b1bf8ea4b250ba6a7a6e708e60faff37e0d44afc1508eaa6",
+      "bytes": 115477,
+      "source": "icones/brs-icone-verde-2048.png",
+      "sourceSha256": "31bd55164443e165b1bf8ea4b250ba6a7a6e708e60faff37e0d44afc1508eaa6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-256.png",
+      "sha256": "214cdf255c3f5bc88bf26fe6b8ffc66215acfa4a00d53912b2e6c497792dcfe7",
+      "bytes": 11602,
+      "source": "icones/brs-icone-verde-256.png",
+      "sourceSha256": "214cdf255c3f5bc88bf26fe6b8ffc66215acfa4a00d53912b2e6c497792dcfe7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-32.png",
+      "sha256": "0eb01731b00993bfe183390a0d447745e99932dcee72e07413c227b414f23043",
+      "bytes": 1290,
+      "source": "icones/brs-icone-verde-32.png",
+      "sourceSha256": "0eb01731b00993bfe183390a0d447745e99932dcee72e07413c227b414f23043",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-512.png",
+      "sha256": "7481950ff5a34d215f3867eae791c4d8d47e6a68d1e698ce8bd40c402cb17adb",
+      "bytes": 24264,
+      "source": "icones/brs-icone-verde-512.png",
+      "sourceSha256": "7481950ff5a34d215f3867eae791c4d8d47e6a68d1e698ce8bd40c402cb17adb",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs-64.png",
+      "sha256": "a71bb0b99132bdcb5fcbd3b21167de1da8500b8876db1705c27485d0059f2585",
+      "bytes": 2827,
+      "source": "icones/brs-icone-verde-64.png",
+      "sourceSha256": "a71bb0b99132bdcb5fcbd3b21167de1da8500b8876db1705c27485d0059f2585",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/brs.svg",
+      "sha256": "17f88cca0d3d24e9ef01c6cb62969f30bbdf085fdc6aa907db1086c53d9b802c",
+      "bytes": 6645,
+      "source": "vetores/brs-icone-verde.svg",
+      "sourceSha256": "17f88cca0d3d24e9ef01c6cb62969f30bbdf085fdc6aa907db1086c53d9b802c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/android-chrome-192.png",
+      "sha256": "9f42464414b209dc78ede469bf53a21142e2d74394193fb47cfd8576d0f05ab6",
+      "bytes": 12458,
+      "source": "icones/android-chrome-192.png",
+      "sourceSha256": "9f42464414b209dc78ede469bf53a21142e2d74394193fb47cfd8576d0f05ab6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/android-chrome-512.png",
+      "sha256": "02b7c287f2d7b5013a1991211dba1a2d988fff1b3d9d760fb1a480a7bd1856b4",
+      "bytes": 17222,
+      "source": "icones/android-chrome-512.png",
+      "sourceSha256": "02b7c287f2d7b5013a1991211dba1a2d988fff1b3d9d760fb1a480a7bd1856b4",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/apple-touch-icon-180.png",
+      "sha256": "4cd18b6b8daaa78b806915fd2e66a698403d6b57f6b89393b58c4fc19f6fa443",
+      "bytes": 11756,
+      "source": "icones/apple-touch-icon-180.png",
+      "sourceSha256": "4cd18b6b8daaa78b806915fd2e66a698403d6b57f6b89393b58c4fc19f6fa443",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-1024.png",
+      "sha256": "2792d2b10db5cea2ede205b2a2cfcf1880f9bcc72fdd10e32bb4dc4e013b64fc",
+      "bytes": 24877,
+      "source": "icones/brs-branco-1024.png",
+      "sourceSha256": "2792d2b10db5cea2ede205b2a2cfcf1880f9bcc72fdd10e32bb4dc4e013b64fc",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-128.png",
+      "sha256": "539406701b2071786f4d98ef85ac4580fbbb57d946a681f06201274d0b653d04",
+      "bytes": 2301,
+      "source": "icones/brs-branco-128.png",
+      "sourceSha256": "539406701b2071786f4d98ef85ac4580fbbb57d946a681f06201274d0b653d04",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-16.png",
+      "sha256": "f62757d2a2b8684ffde8db9e02475eea6dc1439129fce77e454ebdfe6e950e1c",
+      "bytes": 281,
+      "source": "icones/brs-branco-16.png",
+      "sourceSha256": "f62757d2a2b8684ffde8db9e02475eea6dc1439129fce77e454ebdfe6e950e1c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-2048.png",
+      "sha256": "3ef6dd5590110b2ccf5a567e172d5ab8b7a97ec1aded7dcac08aa462cd2ffee5",
+      "bytes": 59275,
+      "source": "icones/brs-branco-2048.png",
+      "sourceSha256": "3ef6dd5590110b2ccf5a567e172d5ab8b7a97ec1aded7dcac08aa462cd2ffee5",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-2048.webp",
+      "sha256": "ef4bfd284287ce11d7f30d56af61637b666fdb854809ffc979765f7918aa0c2a",
+      "bytes": 20140,
+      "source": "icones/brs-branco-2048.webp",
+      "sourceSha256": "ef4bfd284287ce11d7f30d56af61637b666fdb854809ffc979765f7918aa0c2a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-256.png",
+      "sha256": "2bafa17962b536321b3c0cd184d2447c285ca4de3755ff4528c14e2eb53c0a8c",
+      "bytes": 4879,
+      "source": "icones/brs-branco-256.png",
+      "sourceSha256": "2bafa17962b536321b3c0cd184d2447c285ca4de3755ff4528c14e2eb53c0a8c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-32.png",
+      "sha256": "12ddfa26abc1419ac2214324e6ab36e2b71068b27a42e3faf112899a80ba2b24",
+      "bytes": 523,
+      "source": "icones/brs-branco-32.png",
+      "sourceSha256": "12ddfa26abc1419ac2214324e6ab36e2b71068b27a42e3faf112899a80ba2b24",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-4096.png",
+      "sha256": "e05e5951def3afe495dd6f0e1dd9d463aff7c044c155c41185edb8209ee387e2",
+      "bytes": 151063,
+      "source": "icones/brs-branco-4096.png",
+      "sourceSha256": "e05e5951def3afe495dd6f0e1dd9d463aff7c044c155c41185edb8209ee387e2",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-48.png",
+      "sha256": "fc35abd1c116d14a51e5be2579b8ab87a9cd4e4ff5eef68c0b4d14afacebe51d",
+      "bytes": 822,
+      "source": "icones/brs-branco-48.png",
+      "sourceSha256": "fc35abd1c116d14a51e5be2579b8ab87a9cd4e4ff5eef68c0b4d14afacebe51d",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-512.png",
+      "sha256": "830ba93d779db09d54f83e6c70fbcce81a427387c68e5f2b37f27b00736fb906",
+      "bytes": 10836,
+      "source": "icones/brs-branco-512.png",
+      "sourceSha256": "830ba93d779db09d54f83e6c70fbcce81a427387c68e5f2b37f27b00736fb906",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-512.webp",
+      "sha256": "a103de500b60912f90fdbd9013c042cb19d7876c8ffa3f24eddef9a1c78b0e4d",
+      "bytes": 4750,
+      "source": "icones/brs-branco-512.webp",
+      "sourceSha256": "a103de500b60912f90fdbd9013c042cb19d7876c8ffa3f24eddef9a1c78b0e4d",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-branco-64.png",
+      "sha256": "1cb8948cedf30ee8e8dfb20002fe2ad6118082237e616e9edd521ebcce43088c",
+      "bytes": 1085,
+      "source": "icones/brs-branco-64.png",
+      "sourceSha256": "1cb8948cedf30ee8e8dfb20002fe2ad6118082237e616e9edd521ebcce43088c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-1024.png",
+      "sha256": "e8a83355a9a69814525d5a8b764be440d3e3cad2af7e0cc4a71498c722d5076e",
+      "bytes": 51187,
+      "source": "icones/brs-icone-lima-1024.png",
+      "sourceSha256": "e8a83355a9a69814525d5a8b764be440d3e3cad2af7e0cc4a71498c722d5076e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-1254.png",
+      "sha256": "f77d2b1bf9fa339caf40c796593a2b3e0753c4eeb7672c0df9ab3048a1e64f12",
+      "bytes": 67415,
+      "source": "vetores/brs-icone-lima.svg",
+      "sourceSha256": "5405333244108c25285025ce7e986cc9402a1177d88d2c4c5043d08caa6e8a37",
+      "method": "vector-render-1254x1254"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-1254.webp",
+      "sha256": "1de96ddbd18ce1ea7939f851ce6bdcaba0e2358676b380dc2aea589f96655065",
+      "bytes": 23656,
+      "source": "vetores/brs-icone-lima.svg",
+      "sourceSha256": "5405333244108c25285025ce7e986cc9402a1177d88d2c4c5043d08caa6e8a37",
+      "method": "vector-render-1254x1254"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-128.png",
+      "sha256": "510cf505000cab1c396dee4e9412e968e162025e8b4eb783604ba39e82108bf9",
+      "bytes": 5550,
+      "source": "icones/brs-icone-lima-128.png",
+      "sourceSha256": "510cf505000cab1c396dee4e9412e968e162025e8b4eb783604ba39e82108bf9",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-16.png",
+      "sha256": "e7147b93ab773213df7b9f6d3c24a34c5148c5ee5256023edb752884bcb5d524",
+      "bytes": 592,
+      "source": "icones/brs-icone-lima-16.png",
+      "sourceSha256": "e7147b93ab773213df7b9f6d3c24a34c5148c5ee5256023edb752884bcb5d524",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-2048.png",
+      "sha256": "b2df25e661c8e95c11ed0177a68f4c761978bdf2bef403b61c2f11b513405f66",
+      "bytes": 114539,
+      "source": "icones/brs-icone-lima-2048.png",
+      "sourceSha256": "b2df25e661c8e95c11ed0177a68f4c761978bdf2bef403b61c2f11b513405f66",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-2048.webp",
+      "sha256": "0be1f4f7e70bf40d1e9c9f9279eeb4b3fcf0bf51fbf1eef271c54b75ca0eb917",
+      "bytes": 38382,
+      "source": "icones/brs-icone-lima-2048.webp",
+      "sourceSha256": "0be1f4f7e70bf40d1e9c9f9279eeb4b3fcf0bf51fbf1eef271c54b75ca0eb917",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-256.png",
+      "sha256": "bc10dbb315ff337e2e5a7be5f80525441729ae04eae2cd76c0e50e3d083c61b0",
+      "bytes": 11476,
+      "source": "icones/brs-icone-lima-256.png",
+      "sourceSha256": "bc10dbb315ff337e2e5a7be5f80525441729ae04eae2cd76c0e50e3d083c61b0",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-32.png",
+      "sha256": "67ed7e5feb3a89fb5bcba60038b82beb33277e8630d23b8ce18e99963227f1ff",
+      "bytes": 1280,
+      "source": "icones/brs-icone-lima-32.png",
+      "sourceSha256": "67ed7e5feb3a89fb5bcba60038b82beb33277e8630d23b8ce18e99963227f1ff",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-4096.png",
+      "sha256": "6fe90e906139b327123e134c5b8d3aafd9192f7027cffbd7343b3225e9e984d3",
+      "bytes": 262413,
+      "source": "icones/brs-icone-lima-4096.png",
+      "sourceSha256": "6fe90e906139b327123e134c5b8d3aafd9192f7027cffbd7343b3225e9e984d3",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-48.png",
+      "sha256": "c43dc166bce454ce0137b1332c693e50531d8765f8890969eab75560ea89703d",
+      "bytes": 2065,
+      "source": "icones/brs-icone-lima-48.png",
+      "sourceSha256": "c43dc166bce454ce0137b1332c693e50531d8765f8890969eab75560ea89703d",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-512.png",
+      "sha256": "c3a315bd59c7c39560739ffd12a4c41faa6b14dcde541d30cd61e094d20d8dbf",
+      "bytes": 24218,
+      "source": "icones/brs-icone-lima-512.png",
+      "sourceSha256": "c3a315bd59c7c39560739ffd12a4c41faa6b14dcde541d30cd61e094d20d8dbf",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-512.webp",
+      "sha256": "d656833b22f664c8cbc65c518c82504228c4167e0dc3a8e6de2bd0bb0e551244",
+      "bytes": 10440,
+      "source": "icones/brs-icone-lima-512.webp",
+      "sourceSha256": "d656833b22f664c8cbc65c518c82504228c4167e0dc3a8e6de2bd0bb0e551244",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-lima-64.png",
+      "sha256": "3ff48c15e8e33b3aa83aeb46271cd541f4d4fe4efd9579f1e0cb39f05f496ee3",
+      "bytes": 2783,
+      "source": "icones/brs-icone-lima-64.png",
+      "sourceSha256": "3ff48c15e8e33b3aa83aeb46271cd541f4d4fe4efd9579f1e0cb39f05f496ee3",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-1024.png",
+      "sha256": "7e258e9c82833a621b0434cf350353a5f307126790d5e0995de099e79258f791",
+      "bytes": 51344,
+      "source": "icones/brs-icone-verde-1024.png",
+      "sourceSha256": "7e258e9c82833a621b0434cf350353a5f307126790d5e0995de099e79258f791",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-128.png",
+      "sha256": "7a59eaaa6bbfd2c1c99a29a6eec984f84d8e860e2eec3df2170614aa13c7e048",
+      "bytes": 5640,
+      "source": "icones/brs-icone-verde-128.png",
+      "sourceSha256": "7a59eaaa6bbfd2c1c99a29a6eec984f84d8e860e2eec3df2170614aa13c7e048",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-16.png",
+      "sha256": "e18419a76ec0ca3c404a2a00f25097137e6d3fff5f34e196c9dbb20ce984b7e7",
+      "bytes": 592,
+      "source": "icones/brs-icone-verde-16.png",
+      "sourceSha256": "e18419a76ec0ca3c404a2a00f25097137e6d3fff5f34e196c9dbb20ce984b7e7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-2048.png",
+      "sha256": "31bd55164443e165b1bf8ea4b250ba6a7a6e708e60faff37e0d44afc1508eaa6",
+      "bytes": 115477,
+      "source": "icones/brs-icone-verde-2048.png",
+      "sourceSha256": "31bd55164443e165b1bf8ea4b250ba6a7a6e708e60faff37e0d44afc1508eaa6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-2048.webp",
+      "sha256": "10dfcd5fc4d78af37540d5976952ad8726b3cd71ba7a227ca219c723f4e46ed5",
+      "bytes": 38928,
+      "source": "icones/brs-icone-verde-2048.webp",
+      "sourceSha256": "10dfcd5fc4d78af37540d5976952ad8726b3cd71ba7a227ca219c723f4e46ed5",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-256.png",
+      "sha256": "214cdf255c3f5bc88bf26fe6b8ffc66215acfa4a00d53912b2e6c497792dcfe7",
+      "bytes": 11602,
+      "source": "icones/brs-icone-verde-256.png",
+      "sourceSha256": "214cdf255c3f5bc88bf26fe6b8ffc66215acfa4a00d53912b2e6c497792dcfe7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-32.png",
+      "sha256": "0eb01731b00993bfe183390a0d447745e99932dcee72e07413c227b414f23043",
+      "bytes": 1290,
+      "source": "icones/brs-icone-verde-32.png",
+      "sourceSha256": "0eb01731b00993bfe183390a0d447745e99932dcee72e07413c227b414f23043",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-4096.png",
+      "sha256": "b980fed11d8958381f45a1a2b02ce65a3327daf26b53edb276b250a41e31cef6",
+      "bytes": 263667,
+      "source": "icones/brs-icone-verde-4096.png",
+      "sourceSha256": "b980fed11d8958381f45a1a2b02ce65a3327daf26b53edb276b250a41e31cef6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-48.png",
+      "sha256": "b3d4bc90f9740a207a9c99c53220396fdae5b4cc79057322df71a1518d0a2cf7",
+      "bytes": 2101,
+      "source": "icones/brs-icone-verde-48.png",
+      "sourceSha256": "b3d4bc90f9740a207a9c99c53220396fdae5b4cc79057322df71a1518d0a2cf7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-512.png",
+      "sha256": "7481950ff5a34d215f3867eae791c4d8d47e6a68d1e698ce8bd40c402cb17adb",
+      "bytes": 24264,
+      "source": "icones/brs-icone-verde-512.png",
+      "sourceSha256": "7481950ff5a34d215f3867eae791c4d8d47e6a68d1e698ce8bd40c402cb17adb",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-512.webp",
+      "sha256": "2ae21f74acec46d778410702ef9019c196a3a61046a2ded5ca9b12caddffdac4",
+      "bytes": 10784,
+      "source": "icones/brs-icone-verde-512.webp",
+      "sourceSha256": "2ae21f74acec46d778410702ef9019c196a3a61046a2ded5ca9b12caddffdac4",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-icone-verde-64.png",
+      "sha256": "a71bb0b99132bdcb5fcbd3b21167de1da8500b8876db1705c27485d0059f2585",
+      "bytes": 2827,
+      "source": "icones/brs-icone-verde-64.png",
+      "sourceSha256": "a71bb0b99132bdcb5fcbd3b21167de1da8500b8876db1705c27485d0059f2585",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-1024.png",
+      "sha256": "d23b9453abe1b427826276c1ba214a614e788356bcf860aafb3c527cb96a8658",
+      "bytes": 30579,
+      "source": "icones/brs-marca-lima-1024.png",
+      "sourceSha256": "d23b9453abe1b427826276c1ba214a614e788356bcf860aafb3c527cb96a8658",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-128.png",
+      "sha256": "1dd1255523c6de54d0bc260d97aacabf20e527bdf249e7d1958bde7fc6824457",
+      "bytes": 3180,
+      "source": "icones/brs-marca-lima-128.png",
+      "sourceSha256": "1dd1255523c6de54d0bc260d97aacabf20e527bdf249e7d1958bde7fc6824457",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-16.png",
+      "sha256": "52e56f934bd1c8f4c48e2b184ae178b18aa6b19c0ba11f08547d884b90c3c616",
+      "bytes": 345,
+      "source": "icones/brs-marca-lima-16.png",
+      "sourceSha256": "52e56f934bd1c8f4c48e2b184ae178b18aa6b19c0ba11f08547d884b90c3c616",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-2048.png",
+      "sha256": "a13bcb4c19dba17832f117ce4f70030cc4b6ac64335cd6f4c82fe435dd6a46dc",
+      "bytes": 70456,
+      "source": "icones/brs-marca-lima-2048.png",
+      "sourceSha256": "a13bcb4c19dba17832f117ce4f70030cc4b6ac64335cd6f4c82fe435dd6a46dc",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-2048.webp",
+      "sha256": "4e7bffaf8dbbae1a8d4fa5d508326572e8e0f0d0d858b06269163c05b12ac13e",
+      "bytes": 20440,
+      "source": "icones/brs-marca-lima-2048.webp",
+      "sourceSha256": "4e7bffaf8dbbae1a8d4fa5d508326572e8e0f0d0d858b06269163c05b12ac13e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-256.png",
+      "sha256": "28184d5550e91aa321bca295b718c6bd940ca0b455674b5108d1b1e65b6e7d5a",
+      "bytes": 6605,
+      "source": "icones/brs-marca-lima-256.png",
+      "sourceSha256": "28184d5550e91aa321bca295b718c6bd940ca0b455674b5108d1b1e65b6e7d5a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-32.png",
+      "sha256": "7e72889eb854d089bc6e62653fb8c4c877486d85e61a8b8b8146ef980c7cf96b",
+      "bytes": 684,
+      "source": "icones/brs-marca-lima-32.png",
+      "sourceSha256": "7e72889eb854d089bc6e62653fb8c4c877486d85e61a8b8b8146ef980c7cf96b",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-4096.png",
+      "sha256": "8277d3501f84a3aea678c0a27efe158bda1c3dbcca613638ccf5cbf9d94e24b0",
+      "bytes": 173366,
+      "source": "icones/brs-marca-lima-4096.png",
+      "sourceSha256": "8277d3501f84a3aea678c0a27efe158bda1c3dbcca613638ccf5cbf9d94e24b0",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-48.png",
+      "sha256": "e78ab58a8502e6e3dac6958c89f09730f02655ced5b520daaffd79844ebd11d2",
+      "bytes": 1193,
+      "source": "icones/brs-marca-lima-48.png",
+      "sourceSha256": "e78ab58a8502e6e3dac6958c89f09730f02655ced5b520daaffd79844ebd11d2",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-512.png",
+      "sha256": "b2bdda4935f412551b76efe3b68daecec4d2e08a714c6228fe8827ddf11cf1db",
+      "bytes": 14075,
+      "source": "icones/brs-marca-lima-512.png",
+      "sourceSha256": "b2bdda4935f412551b76efe3b68daecec4d2e08a714c6228fe8827ddf11cf1db",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-512.webp",
+      "sha256": "3185b9148c036dcdd1308ab6aacfd83918b9364662fda364041b0c20a5ecfaa6",
+      "bytes": 5034,
+      "source": "icones/brs-marca-lima-512.webp",
+      "sourceSha256": "3185b9148c036dcdd1308ab6aacfd83918b9364662fda364041b0c20a5ecfaa6",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-lima-64.png",
+      "sha256": "04bf7f23c2a772e15763337c5d570a70f7756ce20219d52f4aeb307d10d50f6e",
+      "bytes": 1580,
+      "source": "icones/brs-marca-lima-64.png",
+      "sourceSha256": "04bf7f23c2a772e15763337c5d570a70f7756ce20219d52f4aeb307d10d50f6e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-1024.png",
+      "sha256": "64a7596ed1208de116ce55327099254ff0e4194613fedfc326e3aab1af9c2bff",
+      "bytes": 29948,
+      "source": "icones/brs-marca-verde-1024.png",
+      "sourceSha256": "64a7596ed1208de116ce55327099254ff0e4194613fedfc326e3aab1af9c2bff",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-128.png",
+      "sha256": "b6b64ddd82ac139cde5af1cacffd309d40e8d35a258261a52a17e6e4f5fdf398",
+      "bytes": 3147,
+      "source": "icones/brs-marca-verde-128.png",
+      "sourceSha256": "b6b64ddd82ac139cde5af1cacffd309d40e8d35a258261a52a17e6e4f5fdf398",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-16.png",
+      "sha256": "e9cb9b57e0f286d109b85e5cd7ebc4c579db70ad15d70f68466c5cfd228d049e",
+      "bytes": 339,
+      "source": "icones/brs-marca-verde-16.png",
+      "sourceSha256": "e9cb9b57e0f286d109b85e5cd7ebc4c579db70ad15d70f68466c5cfd228d049e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-2048.png",
+      "sha256": "1a4c012ae4e7e40bb603471d5a3fdcde49af075c7f718af36eedfd2d01e75b68",
+      "bytes": 68876,
+      "source": "icones/brs-marca-verde-2048.png",
+      "sourceSha256": "1a4c012ae4e7e40bb603471d5a3fdcde49af075c7f718af36eedfd2d01e75b68",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-2048.webp",
+      "sha256": "23e54aa53c5662b78936f1b20b0c49029e9fcfa8063cfd3ea80958f8c78aaff0",
+      "bytes": 20428,
+      "source": "icones/brs-marca-verde-2048.webp",
+      "sourceSha256": "23e54aa53c5662b78936f1b20b0c49029e9fcfa8063cfd3ea80958f8c78aaff0",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-256.png",
+      "sha256": "d2227cdd1fd8e4391862577f5e324686fc68b84b32f6a534e12af84d62345106",
+      "bytes": 6534,
+      "source": "icones/brs-marca-verde-256.png",
+      "sourceSha256": "d2227cdd1fd8e4391862577f5e324686fc68b84b32f6a534e12af84d62345106",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-32.png",
+      "sha256": "c92a84615bc3f8b30acf3b6517a9b0e813059b2caabd606b70c63563355605e3",
+      "bytes": 681,
+      "source": "icones/brs-marca-verde-32.png",
+      "sourceSha256": "c92a84615bc3f8b30acf3b6517a9b0e813059b2caabd606b70c63563355605e3",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-4096.png",
+      "sha256": "ec72fff13b35b4e641d0a2eda2eb196748942ef72200782daab8ee7440eb184e",
+      "bytes": 169718,
+      "source": "icones/brs-marca-verde-4096.png",
+      "sourceSha256": "ec72fff13b35b4e641d0a2eda2eb196748942ef72200782daab8ee7440eb184e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-48.png",
+      "sha256": "72ca0e93df26ede759e582865f128c225efb6be3be41e8d54cb2a2443251176b",
+      "bytes": 1185,
+      "source": "icones/brs-marca-verde-48.png",
+      "sourceSha256": "72ca0e93df26ede759e582865f128c225efb6be3be41e8d54cb2a2443251176b",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-512.png",
+      "sha256": "74a96fa1ba1870d64f29e2b38064db70528ff4fe20d4066daf346806bc58fdf5",
+      "bytes": 13715,
+      "source": "icones/brs-marca-verde-512.png",
+      "sourceSha256": "74a96fa1ba1870d64f29e2b38064db70528ff4fe20d4066daf346806bc58fdf5",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-512.webp",
+      "sha256": "a6faf70bb2387e37fa627e288c5eaccd3480eef3f6c134706d867acc2fe0fd1a",
+      "bytes": 5020,
+      "source": "icones/brs-marca-verde-512.webp",
+      "sourceSha256": "a6faf70bb2387e37fa627e288c5eaccd3480eef3f6c134706d867acc2fe0fd1a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-marca-verde-64.png",
+      "sha256": "2f4c86f673f24c6ab7b5955f32f8539a40e893c31e3c031a8add6bf5fc3c6728",
+      "bytes": 1577,
+      "source": "icones/brs-marca-verde-64.png",
+      "sourceSha256": "2f4c86f673f24c6ab7b5955f32f8539a40e893c31e3c031a8add6bf5fc3c6728",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-1024.png",
+      "sha256": "0c603611c9cc40ea6ae17d41a1f6f25345a790fb70c4ef4475fb2d355553842a",
+      "bytes": 21255,
+      "source": "icones/brs-preto-1024.png",
+      "sourceSha256": "0c603611c9cc40ea6ae17d41a1f6f25345a790fb70c4ef4475fb2d355553842a",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-128.png",
+      "sha256": "9406ac21762ea07fcaeca08c76b481643131f708a3fec7540a5fd638e33dadb9",
+      "bytes": 2098,
+      "source": "icones/brs-preto-128.png",
+      "sourceSha256": "9406ac21762ea07fcaeca08c76b481643131f708a3fec7540a5fd638e33dadb9",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-16.png",
+      "sha256": "ca803f0c392c33209108c2b20674d1d5a8c7978e328a01498c10972d4c6a1118",
+      "bytes": 269,
+      "source": "icones/brs-preto-16.png",
+      "sourceSha256": "ca803f0c392c33209108c2b20674d1d5a8c7978e328a01498c10972d4c6a1118",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-2048.png",
+      "sha256": "ad7c5ae4fbd27de9ab07f4082b212adefc5c7cac8adf19a59f533cc999a969a5",
+      "bytes": 52791,
+      "source": "icones/brs-preto-2048.png",
+      "sourceSha256": "ad7c5ae4fbd27de9ab07f4082b212adefc5c7cac8adf19a59f533cc999a969a5",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-2048.webp",
+      "sha256": "c03b64300c3e316fdca881974839e3ee1169241b55b8d31478193eddd68e5b94",
+      "bytes": 20136,
+      "source": "icones/brs-preto-2048.webp",
+      "sourceSha256": "c03b64300c3e316fdca881974839e3ee1169241b55b8d31478193eddd68e5b94",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-256.png",
+      "sha256": "1b5125f89b7e1c0efaa2f8a7bb6f4dd78edc09926bf5791c6b3d66cae2af24b0",
+      "bytes": 4246,
+      "source": "icones/brs-preto-256.png",
+      "sourceSha256": "1b5125f89b7e1c0efaa2f8a7bb6f4dd78edc09926bf5791c6b3d66cae2af24b0",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-32.png",
+      "sha256": "a8b04ba500bded55bc17609c65d0c2936a8e5aa91c38af28224bb550065a74c2",
+      "bytes": 478,
+      "source": "icones/brs-preto-32.png",
+      "sourceSha256": "a8b04ba500bded55bc17609c65d0c2936a8e5aa91c38af28224bb550065a74c2",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-4096.png",
+      "sha256": "8af6e25faf706cbaba2e67e731107de29af8362d11458f8b55875965c13fb50b",
+      "bytes": 140882,
+      "source": "icones/brs-preto-4096.png",
+      "sourceSha256": "8af6e25faf706cbaba2e67e731107de29af8362d11458f8b55875965c13fb50b",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-48.png",
+      "sha256": "39f7fbd785cfabad8c72b4236b7899044bdaee52ad730819b6609fe02841e5bd",
+      "bytes": 760,
+      "source": "icones/brs-preto-48.png",
+      "sourceSha256": "39f7fbd785cfabad8c72b4236b7899044bdaee52ad730819b6609fe02841e5bd",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-512.png",
+      "sha256": "9ba14f9517d197c7166f00c56b6272dd5f4e3eeeb44cf356509f77eac5d23fe8",
+      "bytes": 9276,
+      "source": "icones/brs-preto-512.png",
+      "sourceSha256": "9ba14f9517d197c7166f00c56b6272dd5f4e3eeeb44cf356509f77eac5d23fe8",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-512.webp",
+      "sha256": "0cda7fe181e6febd334940acf79922460ce4a1b1f5d933a826d6e12ad82245eb",
+      "bytes": 4744,
+      "source": "icones/brs-preto-512.webp",
+      "sourceSha256": "0cda7fe181e6febd334940acf79922460ce4a1b1f5d933a826d6e12ad82245eb",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/brs-preto-64.png",
+      "sha256": "2903ac7a3d863f886ee1cec75fe1f47a9a4921cc1d92bd8a28430273cfa78c28",
+      "bytes": 1020,
+      "source": "icones/brs-preto-64.png",
+      "sourceSha256": "2903ac7a3d863f886ee1cec75fe1f47a9a4921cc1d92bd8a28430273cfa78c28",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/kit/favicon.ico",
+      "sha256": "121bd0c5fb698dae01dc536be9a02c2e7691ea0c8303ab6f5bcc5bb26717f024",
+      "bytes": 33530,
+      "source": "icones/favicon.ico",
+      "sourceSha256": "121bd0c5fb698dae01dc536be9a02c2e7691ea0c8303ab6f5bcc5bb26717f024",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-branco.pdf",
+      "sha256": "a7a8dd127c14242a12a2b56c5193ee8a4af2ce62dfa86e7bd2dc8bf1b5f28db0",
+      "bytes": 3861,
+      "source": "vetores/brs-branco.pdf",
+      "sourceSha256": "a7a8dd127c14242a12a2b56c5193ee8a4af2ce62dfa86e7bd2dc8bf1b5f28db0",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-icone-lima.pdf",
+      "sha256": "39878f5fe83086f23af680d87abcb987793e471330d4c0e5e57e4943070e188c",
+      "bytes": 3996,
+      "source": "vetores/brs-icone-lima.pdf",
+      "sourceSha256": "39878f5fe83086f23af680d87abcb987793e471330d4c0e5e57e4943070e188c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-icone-verde.pdf",
+      "sha256": "690051d33eddc29b88a637e12683530d916db71b3ef62c382eb3d0a277cbd753",
+      "bytes": 3996,
+      "source": "vetores/brs-icone-verde.pdf",
+      "sourceSha256": "690051d33eddc29b88a637e12683530d916db71b3ef62c382eb3d0a277cbd753",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-marca-lima.pdf",
+      "sha256": "770fcd4b0e732900a98bbb7a39065c4400b866082ddb92bdf484d14cfb0aff5f",
+      "bytes": 3870,
+      "source": "vetores/brs-marca-lima.pdf",
+      "sourceSha256": "770fcd4b0e732900a98bbb7a39065c4400b866082ddb92bdf484d14cfb0aff5f",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-marca-verde.pdf",
+      "sha256": "a5ad23858dfaf900abb68247d40ffafcacb2387311fd91e38774207272a85c56",
+      "bytes": 3867,
+      "source": "vetores/brs-marca-verde.pdf",
+      "sourceSha256": "a5ad23858dfaf900abb68247d40ffafcacb2387311fd91e38774207272a85c56",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/pdf/brs-preto.pdf",
+      "sha256": "7f00f6407ebf94b2bea72c49f43bd58d9bcc004cbf5c55ca875f8c5bdb014ce7",
+      "bytes": 3859,
+      "source": "vetores/brs-preto.pdf",
+      "sourceSha256": "7f00f6407ebf94b2bea72c49f43bd58d9bcc004cbf5c55ca875f8c5bdb014ce7",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-branco.svg",
+      "sha256": "ec7ce88f394d3c6bf45a2af00b68f5f0d82d42a6d1e1ce87bd3757d82541c32e",
+      "bytes": 6594,
+      "source": "vetores/brs-branco.svg",
+      "sourceSha256": "ec7ce88f394d3c6bf45a2af00b68f5f0d82d42a6d1e1ce87bd3757d82541c32e",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-icone-lima.svg",
+      "sha256": "5405333244108c25285025ce7e986cc9402a1177d88d2c4c5043d08caa6e8a37",
+      "bytes": 6645,
+      "source": "vetores/brs-icone-lima.svg",
+      "sourceSha256": "5405333244108c25285025ce7e986cc9402a1177d88d2c4c5043d08caa6e8a37",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-icone-verde.svg",
+      "sha256": "17f88cca0d3d24e9ef01c6cb62969f30bbdf085fdc6aa907db1086c53d9b802c",
+      "bytes": 6645,
+      "source": "vetores/brs-icone-verde.svg",
+      "sourceSha256": "17f88cca0d3d24e9ef01c6cb62969f30bbdf085fdc6aa907db1086c53d9b802c",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-marca-lima.svg",
+      "sha256": "18ac5af732ca74743ba60f5861ea806a5b2d137e7542b2318cbff66accc0c407",
+      "bytes": 6594,
+      "source": "vetores/brs-marca-lima.svg",
+      "sourceSha256": "18ac5af732ca74743ba60f5861ea806a5b2d137e7542b2318cbff66accc0c407",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-marca-verde.svg",
+      "sha256": "0893d9fdce7bbd8e96ad1c3dab241b37e9589a16d65dc3d5babb173e04ff57be",
+      "bytes": 6594,
+      "source": "vetores/brs-marca-verde.svg",
+      "sourceSha256": "0893d9fdce7bbd8e96ad1c3dab241b37e9589a16d65dc3d5babb173e04ff57be",
+      "method": "byte-for-byte"
+    },
+    {
+      "path": "logo/svg/brs-preto.svg",
+      "sha256": "1a0e2cb6399b3cdeb4c4a7e6b8ec74e431b9718c63cee8cfb7a7941027e3836e",
+      "bytes": 6594,
+      "source": "vetores/brs-preto.svg",
+      "sourceSha256": "1a0e2cb6399b3cdeb4c4a7e6b8ec74e431b9718c63cee8cfb7a7941027e3836e",
+      "method": "byte-for-byte"
+    }
+  ]
+}

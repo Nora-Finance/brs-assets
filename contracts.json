@@ -1,0 +1,33 @@
+{
+  "name": "Brazilian Real Stablecoin",
+  "symbol": "BRS",
+  "decimals": 6,
+  "environment": "mainnet",
+  "source": "https://www.nora.finance/docs/integrate/core-concepts/brs-token",
+  "networks": [
+    {
+      "name": "Ethereum",
+      "chainId": 1,
+      "address": "0x0000006238e3C7797Ae71827da303560bae1B125",
+      "explorer": "https://etherscan.io/token/0x0000006238e3C7797Ae71827da303560bae1B125"
+    },
+    {
+      "name": "Base",
+      "chainId": 8453,
+      "address": "0x0000006238e3C7797Ae71827da303560bae1B125",
+      "explorer": "https://basescan.org/token/0x0000006238e3C7797Ae71827da303560bae1B125"
+    },
+    {
+      "name": "Polygon PoS",
+      "chainId": 137,
+      "address": "0x0000006238e3C7797Ae71827da303560bae1B125",
+      "explorer": "https://polygonscan.com/token/0x0000006238e3C7797Ae71827da303560bae1B125"
+    },
+    {
+      "name": "Solana",
+      "cluster": "mainnet-beta",
+      "address": "BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo",
+      "explorer": "https://solscan.io/token/BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo"
+    }
+  ]
+}
