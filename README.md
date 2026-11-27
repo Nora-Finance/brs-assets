@@ -13,18 +13,20 @@ agregadores e materiais de marca.
 | Ethereum | 1 | [`0x0000006238e3C7797Ae71827da303560bae1B125`](https://etherscan.io/token/0x0000006238e3C7797Ae71827da303560bae1B125) |
 | Base | 8453 | [`0x0000006238e3C7797Ae71827da303560bae1B125`](https://basescan.org/token/0x0000006238e3C7797Ae71827da303560bae1B125) |
 | Polygon PoS | 137 | [`0x0000006238e3C7797Ae71827da303560bae1B125`](https://polygonscan.com/token/0x0000006238e3C7797Ae71827da303560bae1B125) |
+| Optimism | 10 | [`0x0000006238e3C7797Ae71827da303560bae1B125`](https://optimistic.etherscan.io/token/0x0000006238e3C7797Ae71827da303560bae1B125) |
 | Solana | Não se aplica | [`BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo`](https://solscan.io/token/BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo) |
 
-**6 decimais** nas quatro redes. Endereços conforme a
+**6 decimais** nas cinco redes. Endereços conforme a
 [documentação oficial](https://www.nora.finance/docs/integrate/core-concepts/brs-token).
-Polygon conferido também por leitura on-chain em 27/09/2026: chainId, bytecode,
-nome, símbolo e decimais. A lista estruturada está em [contracts.json](contracts.json).
+Polygon conferido por leitura on-chain em 27/09/2026 e Optimism conferido por
+leitura on-chain e Sourcify em 27/11/2026: chainId, bytecode, nome, símbolo e
+decimais. A lista estruturada está em [contracts.json](contracts.json).
 
 ## Token list
 
-[brs.tokenlist.json](brs.tokenlist.json), versão **1.1.0**, segue o schema
+[brs.tokenlist.json](brs.tokenlist.json), versão **1.2.0**, segue o schema
 [Uniswap Token Lists](https://github.com/Uniswap/token-lists/blob/main/src/tokenlist.schema.json)
-e inclui Ethereum, Base e Polygon. O mint Solana consta acima e em `contracts.json`;
+e inclui Ethereum, Base, Polygon e Optimism. O mint Solana consta acima e em `contracts.json`;
 não faz parte da lista EVM.
 
 URL para integração:

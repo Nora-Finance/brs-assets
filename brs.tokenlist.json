@@ -1,9 +1,9 @@
 {
   "name": "Nora BRS",
-  "timestamp": "2026-09-27T18:18:30Z",
+  "timestamp": "2026-11-27T15:35:00Z",
   "version": {
     "major": 1,
-    "minor": 1,
+    "minor": 2,
     "patch": 0
   },
   "keywords": [
@@ -39,6 +39,17 @@
     },
     {
       "chainId": 137,
+      "address": "0x0000006238e3C7797Ae71827da303560bae1B125",
+      "name": "Brazilian Real Stablecoin",
+      "symbol": "BRS",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/Nora-Finance/brs-assets/main/logo/brs-256.png",
+      "tags": [
+        "stablecoin"
+      ]
+    },
+    {
+      "chainId": 10,
       "address": "0x0000006238e3C7797Ae71827da303560bae1B125",
       "name": "Brazilian Real Stablecoin",
       "symbol": "BRS",
